@@ -68,3 +68,27 @@ comment code
 ```
 format code
 ```
+18. u
+```
+undo
+```
+19. CTRL + r
+```
+redo
+```
+20. CTRL + o
+```
+jump back
+```
+21. CTRL + i
+```
+jump forward
+```
+22. CTRL + \  CTRL + n
+```
+switch terminal to normal mode
+```
+23. g d
+```
+go definition
+```
